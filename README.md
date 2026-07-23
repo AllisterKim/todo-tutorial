@@ -36,6 +36,16 @@ bun run typecheck  # tsc --noEmit
 bun run format     # Prettier 포맷팅
 ```
 
+## 프로젝트 구조
+
+```
+app/         Next.js App Router 페이지 및 전역 레이아웃/스타일
+components/  Todo 기능 컴포넌트 (입력, 목록, 필터, 검색, 정렬 등) 및 ui/ 하위 shadcn 컴포넌트
+hooks/       Todo 상태를 관리하는 커스텀 훅 (use-todos 등)
+lib/         Todo 관련 유틸리티 함수와 타입 정의
+public/      정적 에셋
+```
+
 ## 챕터별 시작 브랜치
 
 각 레슨은 시작 시점의 코드 상태를 브랜치로 제공합니다. 레슨 본문에서 안내하는 브랜치로 전환한 뒤 따라가시면 됩니다.
